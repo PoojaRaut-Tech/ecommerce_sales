@@ -3,6 +3,6 @@ End to End Ecommerce Sales Analysis and Management Reporting Using Microsoft Exc
 
 
 Contact Details
-Nam:
+Name:
 Email:
 City:
